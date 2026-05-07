@@ -34,16 +34,16 @@ const Architecture = () => {
           </Base>
           
           {/* Carving Arch 1 (Left) */}
-          <Subtraction position={[-7, -1, 0]}>
-            <cylinderGeometry args={[4, 4, 3, 64]} rotation={[Math.PI / 2, 0, 0]} />
+          <Subtraction position={[-7, -1, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[4, 4, 3, 64]} />
           </Subtraction>
           <Subtraction position={[-7, -5, 0]}>
             <boxGeometry args={[8, 8, 3]} />
           </Subtraction>
 
           {/* Carving Arch 2 (Right) */}
-          <Subtraction position={[7, -1, 0]}>
-            <cylinderGeometry args={[4, 4, 3, 64]} rotation={[Math.PI / 2, 0, 0]} />
+          <Subtraction position={[7, -1, 0]} rotation={[Math.PI / 2, 0, 0]}>
+            <cylinderGeometry args={[4, 4, 3, 64]} />
           </Subtraction>
           <Subtraction position={[7, -5, 0]}>
             <boxGeometry args={[8, 8, 3]} />

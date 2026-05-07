@@ -44,7 +44,7 @@ export default function Home() {
 
       // 3. Fixed the TypeScript red squiggly from your screenshot!
       const url = URL.createObjectURL(
-        new Blob([data as Uint8Array], { type: 'audio/mpeg' })
+        new Blob([data as any], { type: 'audio/mpeg' })
       );
       
       setOutputUrl(url);
